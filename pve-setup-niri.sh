@@ -9,12 +9,12 @@ PASSWORD="12345678"
 
 PACK_PATH=$(realpath $(dirname $0))
 
-apt install -y $PACK_PATH/niri_26.4.0-1_amd64.deb
-apt install -y $PACK_PATH/mpvpaper_20260812-1_amd64.deb
-apt install -y $PACK_PATH/swww_0.11.2~master2-1_amd64.deb
-apt install -y $PACK_PATH/swww-daemon_0.11.2~master2-1_amd64.deb
-apt install -y $PACK_PATH/xwayland-satellite_0.8.2-1_amd64.deb
-apt install -y $PACK_PATH/ghostty_0.1.0-1_amd64.deb
+apt install -y $PACK_PATH/package/ghostty_1.4.0_amd64.deb
+apt install -y $PACK_PATH/package/mpvpaper_1.0_amd64.deb
+apt install -y $PACK_PATH/package/niri_26.4.0-1_amd64.deb
+apt install -y $PACK_PATH/package/swww-daemon_0.11.2~master2-1_amd64.deb
+apt install -y $PACK_PATH/package/swww_0.11.2~master2-1_amd64.deb
+apt install -y $PACK_PATH/package/xwayland-satellite_0.8.3-1_amd64.deb
 
 apt install -y sudo bluez blueman pipewire-audio libspa-0.2-bluetooth xdg-desktop-portal xdg-desktop-portal-gtk
 apt install -y alacritty fuzzel swaybg waybar pcmanfm-qt xwayland
