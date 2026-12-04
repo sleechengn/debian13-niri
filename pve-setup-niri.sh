@@ -12,7 +12,7 @@ apt install -y $PACK_PATH/package/swww_0.11.2~master2-1_amd64.deb
 apt install -y $PACK_PATH/package/xwayland-satellite_0.8.3-1_amd64.deb
 apt install -y sudo bluez blueman pipewire-audio libspa-0.2-bluetooth xdg-desktop-portal xdg-desktop-portal-gtk
 apt install -y alacritty fuzzel swaybg waybar pcmanfm-qt xwayland
-apt install -y libpipewire-0.3-0 libpipewire-0.3-dev libdisplay-info2 libseat1 libinput10 libegl1 libegl-mesa0
+apt install -y libpipewire-0.3-0 libpipewire-0.3-dev libdisplay-info2 libseat1 libinput10 libegl1 libegl-mesa0 mpv libmpv2
 apt install -y pavucontrol pipewire pipewire-pulse wireplumber libgtk4-layer-shell0 xdg-desktop-portal-wlr
 apt install -y libadwaita-1-0
 apt install -y flatpak

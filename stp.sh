@@ -10,7 +10,7 @@ apt install -y swww
 apt install -y swww-daemon
 apt install -y xwayland-satellite
 apt install -y ghostty
-apt install -y sudo bluez blueman pipewire-audio libspa-0.2-bluetooth xdg-desktop-portal xdg-desktop-portal-gtk
+apt install -y sudo bluez blueman pipewire-audio libspa-0.2-bluetooth xdg-desktop-portal xdg-desktop-portal-gtk mpv libmpv2
 apt install -y alacritty fuzzel swaybg waybar pcmanfm-qt xwayland
 apt install -y libpipewire-0.3-0 libpipewire-0.3-dev libdisplay-info2 libseat1 libinput10 libegl1 libegl-mesa0
 apt install -y pavucontrol pipewire pipewire-pulse wireplumber libgtk4-layer-shell0 xdg-desktop-portal-wlr
