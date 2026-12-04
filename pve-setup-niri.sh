@@ -33,10 +33,11 @@ if ! id -u $USERNAME > /dev/null 2>&1; then
 else
         if [ ! $(id -u $USERNAME) -eq 100000 ]; then
                 PREFIX=$(grep -o "^$USERNAME:[^:]\\+:[0-9]\\+" /etc/passwd)
+                home_u=$(eval echo "~$USERNAME")
                 USER_F1=$(echo "$PREFIX"|awk -F ':' '{print $1}')
                 USER_F2=$(echo "$PREFIX"|awk -F ':' '{print $2}')
                 sed -i "s/^$USERNAME:[^:]\\+:[0-9]\\+/$USER_F1:$USER_F2:100000/g" /etc/passwd
-                chown -R 100000:100000 /home/$USERNAME
+                chown -R 100000:100000 $home_u
         fi
         if [ ! $(id -g $USERNAME) -eq 100000 ]; then
                 usermod --gid 100000 $USERNAME
